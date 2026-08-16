@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Доброе утро, Веста ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Dreamy animated background -->
+  <div class="sky" aria-hidden="true">
+    <div class="glow glow--one"></div>
+    <div class="glow glow--two"></div>
+    <div class="glow glow--three"></div>
+    <div class="floaters" id="floaters"></div>
+  </div>
+
+  <main class="page">
+
+    <!-- Hero -->
+    <section class="hero">
+      <p class="eyebrow">для тебя, любимая</p>
+      <h1 class="title">Доброе утро,<span class="title-name">Веста</span><span class="title-heart">❤️</span></h1>
+      <p class="tagline">Ты — моя любимая причина улыбаться.</p>
+    </section>
+
+    <!-- Letter card -->
+    <section class="card letter" aria-label="Утреннее письмо">
+      <div class="letter__ribbon" aria-hidden="true">✉️</div>
+      <p class="letter__text">
+        «Доброе утро, моя Веста ❤️<br><br>
+        Пусть сегодня твоё утро будет таким же нежным и красивым, как ты.<br><br>
+        Я хочу, чтобы ты проснулась с улыбкой и знала, что где-то есть человек,
+        который очень тебя любит и думает о тебе.<br><br>
+        Ты — моё маленькое счастье, моя нежность и самая прекрасная часть моего дня.<br><br>
+        Я люблю тебя. Очень. 🥺❤️»
+      </p>
+    </section>
+
+    <!-- Interactive heart -->
+    <section class="card heart-section" aria-label="Нажми на сердце">
+      <div class="heart-stage">
+        <div class="heart-burst" id="heartBurst" aria-hidden="true"></div>
+        <button class="heart-button" id="heartButton" type="button" aria-label="Нажми на сердце, чтобы увидеть тёплое сообщение">
+          <span class="heart-shape" aria-hidden="true"></span>
+          <span class="heart-button__label">Нажми на меня ❤️</span>
+        </button>
+      </div>
+      <p class="heart-message" id="heartMessage" aria-live="polite">&nbsp;</p>
+    </section>
+
+    <!-- Secret message -->
+    <section class="card secret" aria-label="Секретное сообщение">
+      <button class="secret-trigger" id="secretTrigger" type="button" aria-expanded="false" aria-controls="secretMessage">
+        У меня есть кое-что для тебя... 💌
+      </button>
+      <div class="secret-message" id="secretMessage" hidden>
+        <p>
+          Сегодня я обещаю напомнить тебе, какая ты прекрасная.<br><br>
+          И если вдруг день будет плохим — помни, что я всегда на твоей стороне.<br><br>
+          Я рядом с тобой сердцем. ❤️
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>С любовью, от человека, который безумно тебя любит ❤️</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
